@@ -1,10 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Douglas Baldon — Computer Scientist | AI &amp; Software Engineer" src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg">
+  <img alt="Douglas Baldon — Computer Scientist | AI &amp; Software Engineer" src="assets/profile-header-light.svg" width="100%">
 </picture>
-
-**Computer Scientist | AI & Software Engineer**
 
 ## About
 
