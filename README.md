@@ -1,7 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg">
-  <img alt="Douglas Baldon — Computer Scientist | AI &amp; Software Engineer" src="assets/profile-header-light.svg" width="100%">
-</picture>
+<img alt="Douglas Baldon — Computer Scientist | AI &amp; Software Engineer" src="assets/profile-header-light.svg#gh-light-mode-only" width="100%">
+<img alt="Douglas Baldon — Computer Scientist | AI &amp; Software Engineer" src="assets/profile-header-dark-v2.svg#gh-dark-mode-only" width="100%">
 
 ## About
 
