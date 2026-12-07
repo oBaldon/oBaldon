@@ -1,46 +1,66 @@
-<p align="center">
-  <img src="assets/profile-header.svg" alt="Douglas Baldon — sistemas, dados e inteligência artificial" width="100%">
-</p>
+# Douglas Baldon
 
-### Olá, eu sou Douglas.
+**Computer Scientist | AI & Software Engineer**
 
-Exploro a construção de sistemas que transformam dados e conhecimento em ferramentas úteis. Meu trabalho passa por **inteligência artificial, recuperação de informação, engenharia de software e automação** — da ingestão de documentos à experiência de quem usa o produto.
+## About
 
-Gosto de entender o problema por inteiro: a origem dos dados, as decisões de arquitetura e os detalhes que tornam uma solução confiável no mundo real.
+I'm a computer scientist working across software engineering and artificial intelligence. I hold a bachelor's degree in Computer Science from the Federal University of Technology – Paraná (UTFPR), where I also completed technical education in Mechanics.
 
-<br>
+My work connects computational foundations with the design of reliable systems: from research and information processing to software used in real settings.
 
-## Projetos em destaque
+## Professional experience
+
+**Daemon Planejamento · Software & AI Solutions Architect**<br>
+I work on the architecture and development of a regulatory intelligence platform, designing services, data flows and integrations. My work includes document processing, information retrieval, APIs, automation, language models and RAG, as well as translating functional and regulatory requirements into technical solutions. I previously worked as a Data Scientist at Daemon.
+
+**AGEPAR · Paraná's regulatory agency for delegated public services**<br>
+I develop institutional technology solutions, including administrative process automation, full-stack systems, integrations, data processing and application infrastructure.
+
+## Technical focus
+
+**Artificial intelligence & information retrieval**<br>
+Language models, retrieval-augmented generation, machine learning, embeddings, semantic search and document processing.
+
+**Software engineering & architecture**<br>
+API design, system integration, asynchronous processing, testing and the architecture of services.
+
+**Data engineering & computational science**<br>
+Data pipelines, information processing, algorithms, computational simulation and reproducibility.
+
+**Infrastructure & development**<br>
+Python, TypeScript, FastAPI, PostgreSQL, Docker, Linux and Git.
+
+## Featured projects
 
 **01 &nbsp; [InteliReg RAG Service](https://github.com/oBaldon/rag-service)**<br>
-Recuperação de informação regulatória com API, indexação e busca semântica. Uma peça de um ecossistema que conecta documentos a consultas contextualizadas.<br>
+A regulatory information retrieval service that makes documents available for contextual queries. It combines a FastAPI interface with an indexing worker, embeddings and PostgreSQL; language model generation is handled by the consuming application.<br>
 <sub>PYTHON · FASTAPI · POSTGRESQL · EMBEDDINGS</sub>
 
 **02 &nbsp; [Bulário Service](https://github.com/oBaldon/bulario-service)**<br>
-Pipeline para descoberta, ingestão, versionamento e extração de texto de bulas, com atenção à integridade e à rastreabilidade documental.<br>
-<sub>PYTHON · PIPELINES DE DADOS · DOCUMENTOS · POSTGRESQL</sub>
+A document pipeline for discovering and processing medicine package inserts. It downloads and versions PDFs, extracts text and maintains traceable document history for downstream applications.<br>
+<sub>PYTHON · DATA PIPELINES · DOCUMENT PROCESSING · POSTGRESQL</sub>
 
 **03 &nbsp; [YourVoice](https://github.com/oBaldon/yourvoice)**<br>
-Experimento de comunicação por voz no navegador, com salas efêmeras e conexões diretas via WebRTC. O projeto está em desenvolvimento.<br>
+A browser-based voice communication project in development, built around ephemeral rooms and direct peer-to-peer audio. Its current implementation uses WebRTC for audio and WebSockets for signaling.<br>
 <sub>TYPESCRIPT · WEBRTC · WEBSOCKETS · DOCKER</sub>
 
 **04 &nbsp; [Audio Transcriber Service](https://github.com/oBaldon/audio-transcriber-service)**<br>
-Serviço de transcrição de áudio com Whisper, alinhamento de palavras e identificação de locutores.<br>
-<sub>PYTHON · FASTAPI · WHISPER · PROCESSAMENTO DE ÁUDIO</sub>
+An API for transcribing audio files, with word-level alignment and speaker diarization when available. It uses Whisper and WhisperX to turn audio into structured transcripts.<br>
+<sub>PYTHON · FASTAPI · WHISPER · WHISPERX</sub>
 
-[Explorar todos os repositórios →](https://github.com/oBaldon?tab=repositories)
+## Research & interests
 
-<br>
+My academic experience includes applied artificial intelligence, machine learning, computational simulations and development with Unity and C#. Beyond my professional work, I study and explore artificial intelligence, computer science, algorithms and optimization, mathematics, theoretical physics, complex systems, philosophy of science and game development.
 
-## Áreas de interesse
+## Open source
 
-**Inteligência aplicada** &nbsp; / &nbsp; LLMs, busca semântica, RAG e processamento de linguagem<br>
-**Engenharia de dados** &nbsp; / &nbsp; ingestão, pipelines, documentos e rastreabilidade<br>
-**Construção de sistemas** &nbsp; / &nbsp; APIs, arquitetura, integração e automação<br>
-**Experiências em tempo real** &nbsp; / &nbsp; voz, redes e comunicação entre navegadores
+I use open source software as a foundation for building and learning. I share projects and documentation here, and welcome opportunities to learn from and contribute to the wider technical community.
 
-<br>
+## Contact
+
+[GitHub · @oBaldon](https://github.com/oBaldon)
 
 ---
 
-<sub>DOUGLAS BALDON &nbsp; / &nbsp; <a href="https://github.com/oBaldon">@OBALDON</a> &nbsp; / &nbsp; CONSTRUINDO, APRENDENDO E COMPARTILHANDO.</sub>
+> O humano sente para compreender porque precisa,<br>
+> a IA compreende sem sentir porque pode.
