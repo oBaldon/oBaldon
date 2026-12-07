@@ -1,4 +1,8 @@
-# Douglas Baldon
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="Douglas Baldon — Computer Scientist | AI &amp; Software Engineer" src="assets/header-light.svg" width="100%">
+</picture>
 
 **Computer Scientist | AI & Software Engineer**
 
@@ -10,7 +14,7 @@ My work connects computational foundations with the design of reliable systems: 
 
 ## Professional experience
 
-**Daemon Planejamento · Software & AI Solutions Architect**<br>
+**Daemon Planejamento · IT Leader | Software & AI Solutions Architect**<br>
 I work on the architecture and development of a regulatory intelligence platform, designing services, data flows and integrations. My work includes document processing, information retrieval, APIs, automation, language models and RAG, as well as translating functional and regulatory requirements into technical solutions. I previously worked as a Data Scientist at Daemon.
 
 **AGEPAR · Paraná's regulatory agency for delegated public services**<br>
@@ -28,7 +32,7 @@ API design, system integration, asynchronous processing, testing and the archite
 Data pipelines, information processing, algorithms, computational simulation and reproducibility.
 
 **Infrastructure & development**<br>
-Python, TypeScript, FastAPI, PostgreSQL, Docker, Linux and Git.
+Python, TypeScript, FastAPI, React, Vite, PostgreSQL, Redis, Docker, Nginx, Linux and Git.
 
 ## Featured projects
 
@@ -54,11 +58,11 @@ My academic experience includes applied artificial intelligence, machine learnin
 
 ## Open source
 
-I use open source software as a foundation for building and learning. I share projects and documentation here, and welcome opportunities to learn from and contribute to the wider technical community.
+I share projects and learn from open source software. My contributions include an [open pull request to PlanBuild](https://github.com/sirskunkalot/PlanBuild/pull/169) that expands PlanTotem inventory and enables resource tracking while it is disabled.
 
 ## Contact
 
-[GitHub · @oBaldon](https://github.com/oBaldon)
+[LinkedIn · Douglas Baldon](https://www.linkedin.com/in/douglasbaldon/)
 
 ---
 
